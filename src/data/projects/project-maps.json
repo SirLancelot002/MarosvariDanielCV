@@ -1,0 +1,294 @@
+{
+  "id": "project-maps",
+  "level": 6,
+  "color": "#f3a66c",
+  "headerSrc": "projects/ProjectMapsLandingPage.webp",
+  "startDate": "2026-10-19",
+  "endDate": "2026-12-19",
+  "translations": {
+    "en": {
+      "title": "projectMaps",
+      "role": "Full-stack developer (BME coursework)",
+      "shortDescription": "Built a bilingual project management app with ASP.NET Core, SQL Server, Preact, and TypeScript. Teams organize projects into phases and activities, invite collaborators, submit proposals, and track weighted progress and delays.",
+      "tags": [
+        "C#",
+        "REST API",
+        "Async Programming",
+        "OOP",
+        "ORM",
+        "Preact",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Responsive design",
+        "xUnit",
+        "Git"
+      ],
+      "content": [
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Overview",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "I built projectMaps for the Software Laboratory course at the Budapest University of Technology and Economics (BME). The app brings planning, team responsibilities, and progress tracking into one workspace. I worked across the stack, from the SQL Server data model and C# API to the English and Hungarian interface built with Preact, TypeScript, Vite, and i18next."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsLandingPage.webp",
+              "caption": "projectMaps landing page",
+              "alt": "The projectMaps landing page with a contour-map background, navigation bar, and language selector"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Project workspace and collaboration",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "The workspace breaks projects into phases and activities such as tasks and meetings. A tree sidebar lets users move between levels, while ownership and manager assignments determine who can edit each item. The API enforces those permissions and manages project and phase invitations separately from accepted membership.",
+              "weight": 6
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsProjektsPage.webp",
+              "caption": "Project hierarchy and phase details",
+              "alt": "Project tree beside the selected phase's details, progress settings, and invitation controls",
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Progress and analytics",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "Projects and phases can use manual progress or calculate it automatically: completed activities contribute to a phase by weight, and phase progress rolls up to the project as a weighted average. The analytics dashboard aggregates project data in the browser to show progress and overdue work by project and manager."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsAnaliticsPage.webp",
+              "caption": "Progress and overdue work dashboard",
+              "alt": "Analytics dashboard with project progress bars, overdue item counts, and progress grouped by manager"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "From request to proposal",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "Users can publish requests with optional requirements. Each proposal is already a project, with the request's specified fields inherited and locked by the API. The publisher can select one proposal as the solution. The TypeScript client centralizes these API calls and validates the response data before it reaches the UI."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsFrontendCode.webp",
+              "caption": "TypeScript API client for requests and proposals",
+              "alt": "Frontend source code for submitting proposals, selecting a solution, and validating API responses"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Backend and testing",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "I separated HTTP controllers, application services, and domain rules in ASP.NET Core. The backend uses cookie sessions and EF Core with SQL Server. It saves a new project and its initial phase together, and uses transactions when users accept, decline, or revoke invitations. The xUnit suite covers domain rules, the HTTP pipeline, and SQL Server behavior, including concurrent invitation changes."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsBackendCode.webp",
+              "caption": "ASP.NET Core project controller and xUnit Test Explorer",
+              "alt": "Visual Studio showing the C# project controller, solution structure, and passing backend tests"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Development history and source code",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "The Git history follows the project from its first domain classes and database migration through the workspace, request workflow, and analytics. The reference repository contains the source code and instructions for running and testing the application locally."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsCommitHistory.webp",
+              "caption": "Git history from the first backend changes to the final documentation",
+              "alt": "Git Extensions showing the project commit history"
+            },
+            {
+              "type": "link",
+              "url": "https://github.com/SirLancelot002/ProjectMaps",
+              "text": "View the projectMaps repository on GitHub"
+            }
+          ]
+        }
+      ]
+    },
+    "hu": {
+      "title": "projectMaps",
+      "role": "Full-stack fejlesztő (BME-s egyetemi projekt)",
+      "shortDescription": "Kétnyelvű projektmenedzsment-alkalmazást készítettem ASP.NET Core, SQL Server, Preact és TypeScript használatával. A csapatok fázisokra és tevékenységekre bonthatják a projekteket, tagokat hívhatnak meg, ajánlatokat tehetnek és követhetik az előrehaladást és a késéseket.",
+      "tags": [
+        "C#",
+        "REST API",
+        "Aszinkron programozás",
+        "OOP",
+        "ORM",
+        "Preact",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Reszponzív dizájn",
+        "xUnit",
+        "Git"
+      ],
+      "content": [
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Áttekintés",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "A projectMaps a BME szoftverlabor-tárgyának nagyházi feladataként készült. A célom az volt, hogy a tervezés, a felelősök kijelölése és az előrehaladás követése egy felületen legyen elérhető. Az SQL Server-adatmodelltől és a C# API-tól a Preact, TypeScript, Vite és i18next alapú, magyar és angol felületig a teljes alkalmazáson dolgoztam."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsLandingPage.webp",
+              "caption": "A projectMaps kezdőlapja",
+              "alt": "A projectMaps kezdőlapja szintvonalas háttérrel, navigációs sávval és nyelvválasztóval"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Projektfelület és együttműködés",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "A projektek fázisokból és tevékenységekből, például feladatokból és találkozókból állnak. A fa nézetű oldalsáv segít a szintek közötti navigációban. A tulajdonosi és vezetői szerepkörök határozzák meg, ki mit szerkeszthet. Ezeket a szabályokat az API érvényesíti, és a projekt- és fázismeghívásokat az elfogadott tagságtól elkülönítve kezeli.",
+              "weight": 6
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsProjektsPage.webp",
+              "caption": "Projekthierarchia és a kiválasztott fázis adatai",
+              "alt": "Projektfa a kiválasztott fázis adatai, készültségi beállításai és meghívási lehetősége mellett",
+              "weight": 6
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Előrehaladás és analitika",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "A projekt és a fázis készültsége kézzel is megadható, vagy automatikusan számítható. A fázis készültségét az elkészült tevékenységek súlyaránya adja, a projekt készültsége pedig a fázisok súlyozott átlaga. Az analitikai felület a böngészőben összesíti az adatokat, és projektenként, illetve felelősönként mutatja az előrehaladást és a késéseket."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsAnaliticsPage.webp",
+              "caption": "Készültség és késések az analitikai felületen",
+              "alt": "Projektkészültségi diagramok, a késésben lévő elemek száma és a felelősönkénti készültség"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Megrendelések és ajánlatok",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "A felhasználók opcionális feltételekkel tehetnek közzé megrendeléseket. Az ajánlat eleve projektként jön létre. A szerver átveszi a megrendelésben megadott mezők értékét, és zárolja ezeket a mezőket az ajánlatban. A megrendelő egy ajánlatot választhat ki megoldásként. Az API-hívásokat közös TypeScript-kliens kezeli, amely ellenőrzi a válaszadatokat, mielőtt azok a felületre kerülnek."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsFrontendCode.webp",
+              "caption": "A megrendeléseket és ajánlatokat kezelő TypeScript API-kliens",
+              "alt": "Frontend forráskód az ajánlat beküldéséhez, a megoldás kiválasztásához és az API-válaszok ellenőrzéséhez"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Backend és tesztelés",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "Az ASP.NET Core backendben elkülönítettem a HTTP-vezérlőket, az alkalmazási szolgáltatásokat és az üzleti szabályokat. A munkamenet sütialapú, az adatokat EF Core-on keresztül SQL Server tárolja. A projekt és a kezdőfázisa egy műveletben mentődik; a meglévő meghívások kezelése tranzakcióban történik. Az xUnit-tesztek az üzleti szabályokat, a HTTP-kérések feldolgozását és az SQL Server működését is ellenőrzik, többek között egyidejű meghívásműveleteknél."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsBackendCode.webp",
+              "caption": "ASP.NET Core projektvezérlő és xUnit-teszteredmények",
+              "alt": "Visual Studio a C# projektvezérlővel, a megoldás szerkezetével és a sikeres backendtesztekkel"
+            }
+          ]
+        },
+        {
+          "items": [
+            {
+              "type": "heading",
+              "text": "Fejlesztési előzmények és forráskód",
+              "level": 2
+            },
+            {
+              "type": "paragraph",
+              "text": "A Git-előzmények az első üzleti osztályoktól és adatbázis-migrációtól a projektfelületen és az ajánlatkezelésen át az analitikáig követik a fejlesztést. A GitHub-tárolóban a forráskód mellett a helyi indítás és tesztelés lépései is megtalálhatók."
+            },
+            {
+              "type": "image",
+              "src": "projects/ProjectMapsCommitHistory.webp",
+              "caption": "Git-előzmények az első backendmódosításoktól a végső dokumentációig",
+              "alt": "A projekt commitelőzményei a Git Extensions felületén"
+            },
+            {
+              "type": "link",
+              "url": "https://github.com/SirLancelot002/ProjectMaps",
+              "text": "A projectMaps forráskódja a GitHubon"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
